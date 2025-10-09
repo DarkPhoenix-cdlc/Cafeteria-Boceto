@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Selección de Producto</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../Css/style.css">
+</head>
+<body>
+
+    <div class="seleccion-container">
+        <div class="seleccion-header">
+            <img id="producto-imagen" src="" alt="" class="seleccion-producto-imagen">
+            <h1 id="producto-titulo" class="seleccion-titulo"></h1>
+            <div id="producto-precio" class="seleccion-precio"></div>
+        </div>
+        
+        <div class="seleccion-body">
+            <div class="unidades-section">
+                <h3>UNIDADES</h3>
+                <div class="contador">
+                    <button class="contador-btn" id="decrementar">-</button>
+                    <span class="contador-valor" id="cantidad">1</span>
+                    <button class="contador-btn" id="incrementar">+</button>
+                </div>
+            </div>
+            
+            <div class="ingredientes-section" id="ingredientes-container">
+                <!-- Los ingredientes se añadirán dinámicamente -->
+            </div>
+        </div>
+        
+        <div class="seleccion-footer">
+            <button class="btn-seleccion btn-cancelar" onclick="window.location.href='Inicio.html'">CANCELAR</button>
+            <button class="btn-seleccion btn-anadir" id="btn-anadir">AÑADIR</button>
+        </div>
+    </div>
+
+    <script src="../Js/productos.js"></script>
+    <script src="../Js/seleccion.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cafetería Carta</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../Css/style.css">
+  </head>
+    <body>
+            <div class="tabs-container">
+      <h1 class="display-4 fw-bold inicio">CARRITO<i class="bi bi-basket2-fill"></i></h1>
+      <button class="pestana active"> TU CARRITO</button>
+      <button class="pestana" onclick="location.href='Reserva.html'">TUS DATOS</button>
+    </div>
+        
+        <ul>
+        <div class="productos-grid">
+            <li><div class="producto">
+                <img src="../imagenes/café_leche.jpeg" alt="Café con Leche">
+                <h3>Café con Leche</h3>
+                <p>X2</p>
+                <p>Precio: 1.40€</p>
+                <button class="btn btn-danger eliminar"><i class="bi bi-trash-fill"></i></button>
+            </div></li>
+            <li><div class="producto">
+                <img src="../imagenes/sand-vegetal.jpeg" alt="Sandwich Vegetal">
+                                <h3>Sandwich Vegetal</h3>
+                <p>X1</p>
+                <p>Precio: 2.50€</p>
+                <button class="btn btn-danger eliminar"><i class="bi bi-trash-fill"></i></button>
+            </div></li>
+            <li><div class="producto">
+                <img src="../imagenes/croasan_geltina.jpeg" alt="Croissant de gelatina">
+                <h3>Croissant de gelatina</h3>
+                <p>X1</p>
+                <p>Precio: 1.20€</p>
+                <button class="btn btn-danger eliminar"><i class="bi bi-trash-fill"></i></button>
+            </div></li>
+            <li><div class="producto">
+                <img src="../imagenes/platano.jpeg" alt="Plátano">
+                <h3>Plátano</h3>
+                <p>X1</p>
+                <p>Precio: 1.50€</p>
+                <button class="btn btn-danger eliminar"><i class="bi bi-trash-fill"></i></button>
+            </div></li>
+        </div>
+        
+        </div>
+        </ul>
+
+    <div class="navegacion navegacion-carrito">
+        <a class="btn-siguiente" href="Inicio.html">
+            <i class="bi bi-caret-left-fill"></i>VOLVER
+        </a>
+        <div class="total">TOTAL: 6.20€</div>
+        <a class="btn-siguiente" href="Reserva.html">
+            RESERVAR <i class="bi bi-credit-card-fill"></i>
+        </a>
+    </div>
+    
+        <script src="../Js/productos.js"></script>
+        <script src="../Js/script.js"></script>
